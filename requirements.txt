@@ -1,0 +1,6 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+feast==0.65.0
+joblib

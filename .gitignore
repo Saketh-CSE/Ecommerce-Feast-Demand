@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+feature_repo/data/
+*.db
+*.sqlite
+*.sqlite3
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+
+.env
